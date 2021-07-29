@@ -1,14 +1,26 @@
 # Clean install on Ubuntu
 
+Install `apt` packages
+
 ```bash
-sudo apt install curl wget git zsh fd-find tmux
+sudo apt install curl wget git zsh fd-find tmux && sudo apt install -o Dpkg::Options::="--force-overwrite" bat ripgrep
+```
 
-sudo apt install -o Dpkg::Options::="--force-overwrite" bat ripgrep
+Set shell to `zsh`
+
+```
 chsh -s $(which zsh)
+```
 
-curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -
-sudo apt-get install -y nodejs yarnpkg
+Install latest stable `nodejs` for `coc.nvim` plugin
 
+```
+curl -sL install-node.now.sh | sh
+```
+
+Install `clang`
+
+```
 clang_version=12
 sudo apt install \
   clang-${clang_version} \
@@ -24,10 +36,14 @@ sudo update-alternatives \
   --slave   /usr/bin/clangd                clangd                /usr/bin/clangd-${clang_version} \
   --slave   /usr/bin/clang-tidy            clang-tidy            /usr/bin/clang-tidy-${clang_version} \
   --slave   /usr/bin/lldb                  lldb                  /usr/bin/lldb-${clang_version}
+```
 
+Install `gcc`
+
+```
 gcc_version=10
 sudo apt install g++-{gcc_version} 
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-${version} 100 \
-  --slave /usr/bin/g++ g++ /usr/bin/g++-${version}
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-${gcc_version} 100 \
+  --slave /usr/bin/g++ g++ /usr/bin/g++-${gcc_version}
 
 ```
