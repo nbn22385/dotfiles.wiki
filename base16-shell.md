@@ -7,7 +7,7 @@ git clone https://github.com/chriskempson/base16-shell.git ~/.config/base16-shel
 2. Install [base16-builder-python](https://github.com/InspectorMustache/base16-builder-python)
 
 ```
-pip install pybase16-builder
+pip3 install pybase16-builder
 ```
 
 3. Build the latest `base16-shell` scripts
