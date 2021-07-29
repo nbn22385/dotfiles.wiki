@@ -1,9 +1,9 @@
-# Clean install on Ubuntu
+# Install dependencies
 
 Install `apt` packages
 
 ```bash
-sudo apt install curl wget git zsh fd-find tmux && sudo apt install -o Dpkg::Options::="--force-overwrite" bat ripgrep
+sudo apt install curl wget git zsh fd-find tmux vim && sudo apt install -o Dpkg::Options::="--force-overwrite" bat ripgrep
 ```
 
 Set shell to `zsh`
@@ -45,5 +45,11 @@ gcc_version=10
 sudo apt install g++-{gcc_version} 
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-${gcc_version} 100 \
   --slave /usr/bin/g++ g++ /usr/bin/g++-${gcc_version}
+```
 
+# Install dotfiles
+
+```
+git clone https://github.com/nbn22385/dotfiles ~/dotfiles && cd ~/dotfiles
+./install.sh
 ```
