@@ -15,10 +15,17 @@ pip3 install pybase16-builder
 ```
 cd /tmp
 pybase16 update
-pybase16 build -t shell
 ```
 
-4. Copy the newly generated scripts into the `base16-shell` folder
+4. [OPTIONAL] Edit `sources/schemes/list.yml` to add your custom theme's repo
+
+5. Build the new theme
+
+```
+pybase16 build -t shell -s my-custom-theme
+```
+
+6. Copy the newly generated scripts into the `base16-shell` folder
 
 ```
 rm -rf ~/.config/base16-shell/scripts
