@@ -17,7 +17,15 @@ cd /tmp
 pybase16 update
 ```
 
-4. [OPTIONAL] Edit `sources/schemes/list.yml` to add your custom theme's repo
+4. [OPTIONAL] Edit `sources.yaml` to add my custom themes source, update based on this list.
+
+```
+https://github.com/nbn22385/base16-schemes-source
+```
+
+```
+pybase16 update -c
+```
 
 5. Build the new theme
 
