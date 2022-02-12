@@ -30,12 +30,17 @@ pybase16 update -c
 5. Build the new theme
 
 ```
-pybase16 build -t shell -s my-custom-theme
+pybase16 build -s catppuccin -t shell -t vim
 ```
 
-6. Copy the newly generated scripts into the `base16-shell` folder
+6. Copy the new base16-shell script(s) into the `base16-shell` folder
 
 ```
-rm -rf ~/.config/base16-shell/scripts
-cp -r /tmp/output/shell/scripts ~/.config/base16-shell
+cp -r output/shell/scripts ~/.config/base16-shell
+```
+
+7. Copy the new vim colorscheme(s) to the plugin directory
+
+```
+cp output/vim/colors/base16-catppuccin.vim ~/.vim/pack/minpac/start/base16-vim/colors/
 ```
