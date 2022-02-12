@@ -36,7 +36,7 @@ pybase16 build -s catppuccin -t shell -t vim
 6. Copy the new base16-shell script(s) into the `base16-shell` folder
 
 ```
-cp -r output/shell/scripts ~/.config/base16-shell
+cp output/shell/scripts/base16-catppuccin.sh ~/.config/base16-shell/scripts/
 ```
 
 7. Copy the new vim colorscheme(s) to the plugin directory
