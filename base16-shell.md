@@ -8,6 +8,7 @@ git clone https://github.com/chriskempson/base16-shell.git ~/.config/base16-shel
 
 ```
 pip3 install pybase16-builder
+export PATH=$PATH:~/.local/bin
 ```
 
 3. Update and build the latest `base16-shell` scripts
